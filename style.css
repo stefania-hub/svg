@@ -1,0 +1,29 @@
+.hamburger {
+    width: 60px;
+    height: 60px;
+    cursor: pointer;
+    margin: 40px;
+}
+
+/* colore iniziale */
+.line {
+    stroke: black;
+    stroke-width: 6;
+}
+
+/* cambio colore al passaggio del mouse */
+.hamburger:hover .line {
+    stroke: red;
+}
+
+/* rotazione quando ha la classe "rotate" */
+.rotate {
+    transform: rotate(90deg);
+    transition: 0.3s;
+}
+
+.hamburger svg {
+    transition: 0.3s;
+}
+
+
